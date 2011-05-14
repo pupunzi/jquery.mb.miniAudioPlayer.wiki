@@ -1,1 +1,52 @@
-Welcome to the jquery.mb.miniAudioPlayer wiki!
+h1. jquery.mb.miniAudioPlayer
+
+
+[[ http://dl.dropbox.com/u/1976976/gitHub//mb.miniAudioPlayer.jpg ]]
+
+This is a GUI implementation of Happyworm jPlayer plugin, an HTML5 audio engine, developed on jQuery framework, that let you listen mp3 and ogg file over the html5 audio tag where supported or using an invisible flash player where not supported. For more informations about html5 browsers' support go to jPlayer documentation site. 
+
+h2. go to "demo page":http://pupunzi.com/#mb.components/mb.miniAudioPlayer/miniAudioPlayer.html
+go to "blog page":http://pupunzi.open-lab.com/mb-jquery-components/mb-miniAudioPlayer/
+
+h2. Dependencies:
+  * *needed*: jquery.jplayer.js (by Happyworm: http://www.jplayer.org/)
+  * *needed*: jquery.metadata.js (http://plugins.jquery.com/project/metadata)
+
+h2. JS call for the menu:
+<pre><code>
+      $(".audio").mb_miniPlayer({
+        width:240,
+        inLine:false
+      });
+</code></pre>
+
+h2. HTML constructor for the header:
+
+<pre><code>
+  <a id="m1" class="audio {ogg:'http://www.miaowmusic.com/ogg/Miaow-07-Bubble.ogg'}" href="http://www.miaowmusic.com/mp3/Miaow-07-Bubble.mp3">miaowmusic - Bubble (mp3/ogg)</a>
+</code></pre>
+
+
+
+h2. Parameters:
+
+<b>width</b>: (int) - set the width for the player 
+<b>skin</b>: (string) - set the skin for the player - available: black, blue, orange, red, gray
+<b>volume</b>: (int) - set the volume for the player 
+<b>autoPlay</b>: (boolean) - define if the player should start once initialized
+<b>playAlone</b>: (boolean) - define if the player should close once another player start
+<b>inLine</b>: (boolean) - define if the player should be inline whith the other sibiling elements
+<b>volumeLevels</b>: (int) - set the nunber of steps for the volum control  
+<b>showVolumLevel</b>: (boolean) - define if the volume level command should be visible
+<b>showTime</b>: (boolean) - define if the timer should be visible
+<b>showRew</b>: (boolean) - define if the rewind command should be visible
+<b>addShadow</b>: (boolean) - define if the player display has shadows
+
+h2. Methods:
+
+<b>$.fn.mb_mAPchangeFile(mp3,ogg,title)</b> - with this you can change the file a player is playing.
+Ex.:
+<pre><code>
+$('#m5').mb_mAPchangeFile('http://www.miaowmusic.com/mp3/Miaow-04-Lismore.mp3',false,'Lismore (mp3)')
+</code></pre>
+
