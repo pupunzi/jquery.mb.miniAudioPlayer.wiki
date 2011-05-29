@@ -39,6 +39,8 @@ h2. Parameters:
 <b>showTime</b>: (boolean) - define if the timer should be visible
 <b>showRew</b>: (boolean) - define if the rewind command should be visible
 <b>addShadow</b>: (boolean) - define if the player display has shadows
+<b>mp3</b>: (string) - define the path to the .mp3 file
+<b>ogg</b>: (string) - define the path to the .ogg file
 
 <b>swfPath</b>: (string) - the path to the swf player for the fallback
 
