@@ -6,7 +6,7 @@ h1. jquery.mb.miniAudioPlayer
 This is a GUI implementation of Happyworm jPlayer plugin, an HTML5 audio engine, developed on jQuery framework, that let you listen mp3 and ogg file over the html5 audio tag where supported or using an invisible flash player where not supported. For more informations about html5 browsers' support go to jPlayer documentation site. 
 
 h2. go to "demo page":http://pupunzi.com/#mb.components/mb.miniAudioPlayer/miniAudioPlayer.html
-go to "blog page":http://pupunzi.open-lab.com/mb-jquery-components/mb-miniAudioPlayer/
+go to "blog page":http://pupunzi.open-lab.com/mb-jquery-components/jquery-mb-miniaudioplayer/
 
 h2. Dependencies:
   * *needed*: jquery.jplayer.js (by Happyworm: http://www.jplayer.org/)
