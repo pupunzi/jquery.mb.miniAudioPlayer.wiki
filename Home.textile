@@ -20,7 +20,7 @@ h2. JS call for the menu:
       });
 </code></pre>
 
-h2. HTML constructor for the header:
+h2. HTML constructor:
 
 <pre><code>
   <a id="m1" class="audio {ogg:'http://www.miaowmusic.com/ogg/Miaow-07-Bubble.ogg'}" href="http://www.miaowmusic.com/mp3/Miaow-07-Bubble.mp3">miaowmusic - Bubble (mp3/ogg)</a>
