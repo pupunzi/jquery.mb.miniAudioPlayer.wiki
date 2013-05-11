@@ -12,12 +12,9 @@ h2. Dependencies:
   * *needed*: jquery.jplayer.js (by Happyworm: http://www.jplayer.org/)
   * *needed*: jquery.metadata.js (http://plugins.jquery.com/project/metadata)
 
-h2. JS call for the menu:
+h2. JS call for the player:
 <pre><code>
-      $(".audio").mb_miniPlayer({
-        width:240,
-        inLine:false
-      });
+      $(".audio").mb_miniPlayer();
 </code></pre>
 
 h2. HTML constructor:
