@@ -49,8 +49,14 @@ All the parameters above can be replaced on each element as metadata (see: http:
 h2. Methods:
 
 <b>$.fn.mb_mAPchangeFile(mp3,ogg,title)</b> - with this you can change the file a player is playing.
-Ex.:
 <pre><code>
-$('#m5').mb_mAPchangeFile('http://www.miaowmusic.com/mp3/Miaow-04-Lismore.mp3',false,'Lismore (mp3)')
+Ex.: $('#m5').mb_mAPchangeFile('http://www.miaowmusic.com/mp3/Miaow-04-Lismore.mp3',false,'Lismore (mp3)')
+</code></pre>
+
+<b>$.fn.mb_miniPlayer_play()</b>
+<b>$.fn.mb_miniPlayer_stop()</b>
+<pre><code>
+Ex.: $('#m1').mb_miniPlayer_play()
+Ex.: $('#m1').mb_miniPlayer_stop()
 </code></pre>
 
