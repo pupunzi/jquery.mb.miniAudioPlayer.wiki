@@ -38,6 +38,7 @@ h2. Parameters:
 <b>addShadow</b>: (boolean) - define if the player display has shadows
 <b>mp3</b>: (string) - define the path to the .mp3 file
 <b>ogg</b>: (string) - define the path to the .ogg file
+<b>id3</b>: (boolean) - define if the title and the author should be retrieved from the audio id3 metatags 
 
 <b>swfPath</b>: (string) - the path to the swf player for the fallback
 
