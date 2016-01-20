@@ -8,13 +8,15 @@ This is a GUI implementation of Happyworm jPlayer plugin, an HTML5 audio engine,
 h2. go to "demo page":http://pupunzi.com/#mb.components/mb.miniAudioPlayer/miniAudioPlayer.html
 go to "blog page":http://pupunzi.open-lab.com/mb-jquery-components/jquery-mb-miniaudioplayer/
 
-h2. Dependencies:
-  * *needed*: jquery.jplayer.js (by Happyworm: http://www.jplayer.org/)
-  * *needed*: jquery.metadata.js (http://plugins.jquery.com/project/metadata)
+h2. Add the css and the javascript file in the HEAD of your page:
+<pre><code>
+      $(".audio").mb_miniPlayer();
+</code></pre>
 
 h2. JS call for the player:
 <pre><code>
-      $(".audio").mb_miniPlayer();
+          <link rel="stylesheet" type="text/css" href="css/jquery.mb.miniAudioPlayer.min.css"/>
+          <script src="jquery.mb.miniAudioPlayer.js"></script>
 </code></pre>
 
 h2. HTML constructor:
