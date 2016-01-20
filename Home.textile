@@ -59,7 +59,10 @@ Ex.: $('#m5').mb_miniPlayer_changeFile('http://www.miaowmusic.com/mp3/Miaow-04-L
 
 <b>$.fn.mb_miniPlayer_play()</b>
 <b>$.fn.mb_miniPlayer_stop()</b>
+<b>$.fn.mb_miniPlayer_toggle()</b>
+
 <pre><code>
-Ex.: $('#m1').mb_miniPlayer_play()
-Ex.: $('#m1').mb_miniPlayer_stop()
+Ex.: $('#m1').mb_miniPlayer_play();
+Ex.: $('#m1').mb_miniPlayer_stop();
+Ex.: $('#m1').mb_miniPlayer_toggle();
 </code></pre>
