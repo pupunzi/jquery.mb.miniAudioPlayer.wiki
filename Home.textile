@@ -11,14 +11,14 @@ go to "blog page":http://pupunzi.open-lab.com/mb-jquery-components/jquery-mb-min
 h2. Add the css and the javascript file in the HEAD of your page:
 
 <pre><code>
-      $(".audio").mb_miniPlayer();
+       <link rel="stylesheet" href="css/jquery.mb.miniAudioPlayer.min.css"/>
+       <script src="jquery.mb.miniAudioPlayer.js"></script>
 </code></pre>
 
 h2. JS call for the player:
 
 <pre><code>
-          <link rel="stylesheet" type="text/css" href="css/jquery.mb.miniAudioPlayer.min.css"/>
-          <script src="jquery.mb.miniAudioPlayer.js"></script>
+      $(".audio").mb_miniPlayer();
 </code></pre>
 
 h2. HTML constructor:
