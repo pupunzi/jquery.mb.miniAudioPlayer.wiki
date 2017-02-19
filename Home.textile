@@ -34,7 +34,7 @@ h2. Parameters:
 <b>volume</b>: (int) - set the volume for the player 
 <b>autoPlay</b>: (boolean) - define if the player should start once initialized
 <b>playAlone</b>: (boolean) - define if the player should close once another player start
-<b>inLine</b>: (boolean) - define if the player should be inline width the other sibling elements
+<b>inLine</b>: (boolean) - define if the player should be inline with the other sibling elements
 <b>volumeLevels</b>: (int) - set the number of steps for the volume control  
 <b>showVolumeLevel</b>: (boolean) - define if the volume level command should be visible
 <b>showTime</b>: (boolean) - define if the timer should be visible
