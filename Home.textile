@@ -32,7 +32,7 @@ h2. Parameters:
 <b>width</b>: (int) - set the width for the player 
 <b>skin</b>: (string) - set the skin for the player - available: black, blue, orange, red, gray
 <b>volume</b>: (int) - set the volume for the player 
-<b>autoPlay</b>: (boolean) - define if the player should start once initialized
+<b>autoplay</b>: (boolean) - define if the player should start once initialized
 <b>playAlone</b>: (boolean) - define if the player should close once another player start
 <b>inLine</b>: (boolean) - define if the player should be inline with the other sibling elements
 <b>volumeLevels</b>: (int) - set the number of steps for the volume control  
